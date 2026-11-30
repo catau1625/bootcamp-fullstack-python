@@ -41,6 +41,7 @@ Progresión desde apps básicas hasta aplicaciones completas:
 | `flask_encuesta`, `flask_ajedrez` | Formularios y renderizado dinámico |
 | `flask_crud`, `flask_login`, `flask_dojo` | CRUD, registro/login, bcrypt |
 | `flask_libros`, `flask_recetas`, `flask_pinturas`, `flask_revistas` | Apps completas con favoritos y relaciones N:M |
+| `pag_catalogo_y_foro` | Catálogo de productos con foro, compras y panel de administrador |
 
 ### 04 — Extras
 
