@@ -8,11 +8,13 @@ Colección consolidada de los proyectos y ejercicios desarrollados durante mi fo
 bootcamp-fullstack-python/
 ├── 01-python-fundamentos/     Fundamentos de Python: OOP, estructuras de datos, algoritmos
 ├── 02-mysql/                  Modelado de datos, consultas SQL, diagramas ER
-└── 03-flask/                  Desarrollo web con Flask
-    ├── html-y-contador/       Primeras apps: rutas, plantillas Jinja, sesiones
-    ├── encuesta-y-ajedrez/    Formularios, validaciones y lógica de renderizado
-    ├── crud-y-login/          CRUD completo, autenticación y manejo de usuarios
-    └── apps-completas/        Aplicaciones full-stack con relaciones muchos-a-muchos
+├── 03-flask/                  Desarrollo web con Flask
+│   ├── html-y-contador/       Primeras apps: rutas, plantillas Jinja, sesiones
+│   ├── encuesta-y-ajedrez/    Formularios, validaciones y lógica de renderizado
+│   ├── crud-y-login/          CRUD completo, autenticación y manejo de usuarios
+│   └── apps-completas/        Aplicaciones full-stack con relaciones muchos-a-muchos
+└── 04-extras/                 Experimentos fuera del programa del bootcamp
+    └── face-detect/           Detección facial en imágenes con OpenCV (Haar Cascades)
 ```
 
 ## 🛠️ Stack
@@ -39,6 +41,12 @@ Progresión desde apps básicas hasta aplicaciones completas:
 | `flask_encuesta`, `flask_ajedrez` | Formularios y renderizado dinámico |
 | `flask_crud`, `flask_login`, `flask_dojo` | CRUD, registro/login, bcrypt |
 | `flask_libros`, `flask_recetas`, `flask_pinturas`, `flask_revistas` | Apps completas con favoritos y relaciones N:M |
+
+### 04 — Extras
+
+| Proyecto | Descripción |
+|---|---|
+| `face-detect` | Detección facial en imágenes y video en vivo con OpenCV (Haar Cascades) |
 
 ---
 
